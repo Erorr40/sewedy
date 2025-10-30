@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-10-08",
+  "main": "src/index.ts",
+  "name": "sewedy",
+  "upload_source_maps": true,
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "edu",
+      "database_id": "56aedbbe-0b34-4029-ab4c-4e4e0fa5344c"
+    }
+  ]
+}
